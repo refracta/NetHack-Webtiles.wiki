@@ -1,3 +1,4 @@
+```
 git clone https://github.com/refracta/NetHack-Webtiles
 cd NetHack-Webtiles
 ./dev/build-docker.sh
@@ -11,3 +12,4 @@ cd ./sources/nh366/
 
 cd ../../
 npm start
+```
