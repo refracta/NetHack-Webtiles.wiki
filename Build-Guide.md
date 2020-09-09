@@ -8,8 +8,6 @@ chmod -R 777 ./dev
 ./dev/init-nginx.sh
 service nginx start
 
-npm install
-
 cd ./sources/nh366/
 chmod 777 build.sh
 ./build.sh
