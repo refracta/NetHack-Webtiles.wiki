@@ -1,4 +1,4 @@
-```
+```bash
 git clone https://github.com/refracta/NetHack-Webtiles
 cd NetHack-Webtiles
 chmod -R 777 ./dev
