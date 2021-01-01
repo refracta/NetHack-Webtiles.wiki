@@ -1,4 +1,4 @@
-# NetHack Webtiles
+## NetHack Webtiles
 본 프로젝트의 이상적 목표는 "DCSS Webtiles보다 더 나은 NetHack Webtiles를 만드는 것"입니다.
 해당 목표를 달성하기 위한 단계별 목표는 아래와 같습니다.
 
@@ -16,9 +16,10 @@
 * 슬래시엠 / 언넷핵 지원
 * NAO 부가 기능 통합 (랭킹, 통계)
 
-# 프로젝트 전체 구조 (알파 버전 기준)
+## 프로젝트 전체 구조 (알파 버전 기준)
 ![NWT](https://user-images.githubusercontent.com/58779799/103433510-68ca5400-4c35-11eb-8836-9505bd77d15f.png)
 
+## 구조 설명 바로가기 
 Webtiles Port Structure (Korean)
 
 Webtiles Server Structure (Korean)
