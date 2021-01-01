@@ -18,12 +18,3 @@
 
 ## 프로젝트 전체 구조 (알파 버전 기준)
 ![NWT](https://user-images.githubusercontent.com/58779799/103433510-68ca5400-4c35-11eb-8836-9505bd77d15f.png)
-
-## 구조 설명 바로가기 
-Webtiles Port Structure (Korean)
-
-Webtiles Server Structure (Korean)
-
-Web Structure (Korean)
-
-Build Guide (Korean)
