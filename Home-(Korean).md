@@ -17,7 +17,7 @@
 * NAO 부가 기능 통합 (랭킹, 통계)
 
 # 프로젝트 전체 구조 (알파 버전 기준)
-![NWT](https://user-images.githubusercontent.com/58779799/103433479-d6c24b80-4c34-11eb-9967-466f07d3b8ae.png)
+![NWT](https://user-images.githubusercontent.com/58779799/103433510-68ca5400-4c35-11eb-8836-9505bd77d15f.png)
 
 Webtiles Port Structure (Korean)
 
