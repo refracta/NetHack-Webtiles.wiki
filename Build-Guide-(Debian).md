@@ -1,3 +1,5 @@
+* Tested on WSL Ubuntu 20.04.
+
 ### Env Setting
 ```bash
 git clone https://github.com/refracta/NetHack-Webtiles
