@@ -18,3 +18,6 @@ Step-by-step goals to achieve that goal are as follows.
 
 ## Project Structure (Alpha)
 ![NWT](https://user-images.githubusercontent.com/58779799/103433510-68ca5400-4c35-11eb-8836-9505bd77d15f.png)
+
+## Dev Discord
+NetHack Live: [URL](https://discord.gg/3HVQh8hDxY)
