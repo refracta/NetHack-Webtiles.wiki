@@ -19,6 +19,6 @@ F9: Zoom tile
 ```
 #$ CUSTOM_TILE_FILE_PATH = <TILE URL>
 // Access-Control-Allow-Origin * needed
-#$ CUSTOM_TILE_DATA = {"tileWidth": 32, "tileHeight": 32, "tileName": "User Tile Name", imageWidth: <tileImageWidth>, imageHeight:<tileImageHeight>}
+#$ CUSTOM_TILE_DATA = {"tileWidth": 32, "tileHeight": 32, "tileName": "User Tile Name", imageWidth: <tileImageWidth>, imageHeight: <tileImageHeight>}
 ```
 
