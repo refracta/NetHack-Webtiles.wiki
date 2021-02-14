@@ -23,4 +23,4 @@ Step-by-step goals to achieve that goal are as follows.
 [NetHack Live](https://nethack.live): Located in Gyeonggi-do, South Korea (admin@nethack.live)
 
 ## Dev Discord
-NetHack Live: [URL](https://discord.gg/3HVQh8hDxY)
+NetHack Live(21.02.15): [URL](https://discord.gg/mNcPSDendT)
