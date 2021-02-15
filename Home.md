@@ -5,7 +5,7 @@ Step-by-step goals to achieve that goal are as follows.
 * ~Implementation of registration and login~
 * ~Basic level of web play implementation~
 * ~spectator function~
-* ~Game-specific chat / public chat implementation~
+* ~Game chat / public chat implementation~
 * ~Personal RC file modification implementation~
 * ~ttyrec / dumplog / rcfiles web download support~
 * All interfaces supported on the web
