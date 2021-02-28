@@ -8,7 +8,7 @@ Step-by-step goals to achieve that goal are as follows.
 * ~Game chat / public chat implementation~
 * ~Personal RC file modification implementation~
 * ~ttyrec / dumplog / rcfiles web download support~
-* All interfaces supported on the web
+* ~All interfaces supported on the web~
 * Improved interface completion
 * Full support for mobile play
 * Mail daemon support
