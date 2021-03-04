@@ -9,11 +9,11 @@ Step-by-step goals to achieve that goal are as follows.
 * ~Personal RC file modification implementation~
 * ~ttyrec / dumplog / rcfiles web download support~
 * ~All interfaces supported on the web~
-* Improved interface completion
+* ~Improved interface completion~
 * Full support for mobile play
 * Mail daemon support
 * Support SSH/TELNET play through dgamelaunch
-* Support for Slash M / Unnet Hack
+* Support for SlashEM / UnNetHack
 * NAO additional function integration (ranking, statistics)
 
 ## Project Structure (Alpha)
