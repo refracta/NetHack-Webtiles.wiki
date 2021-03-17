@@ -12,6 +12,10 @@
 
 ![](https://user-images.githubusercontent.com/58779799/111531480-ef5bef80-87a7-11eb-9a6d-21d058807a6d.gif)
 
+ > F12 / ESC
+
+Focus/Defocus chat input
+
 # Mobile Feature
  > Pinch Zoom / Swipe Scroll
 
