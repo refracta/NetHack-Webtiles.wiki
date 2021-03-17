@@ -16,6 +16,10 @@
 
 Focus/Defocus chat input
 
+ > '<', '>'
+
+Scroll webtile menu
+
 # Mobile Feature
  > Pinch Zoom / Swipe Scroll
 
