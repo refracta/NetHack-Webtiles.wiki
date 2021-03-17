@@ -26,7 +26,7 @@ Focus/Defocus chat input
 # WebRC
 WebRC is an RC used to control web functions.
 
-It always starts with #$.
+It always starts with `#$`
 
 ## Tile Support
 ```
