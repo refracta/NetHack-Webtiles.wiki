@@ -83,7 +83,7 @@ Below is an example.
 
 `%KEY_ENTER%`: %KEY% + Enter
 
-# Font Change (Experimental)
+## Font Change (Experimental)
 ```
 #$ EXPERIMENTAL_FONT_PATCH = true
 ```
@@ -97,8 +97,17 @@ Change the font with [Nanum Gothic Coding](https://fonts.google.com/specimen/Nan
 
 Always pin the terminal window on top.
 
-# Force Terminal Key
+## Force Terminal Key
 ```
 #$ FORCE_TERMINAL_KEY = true
 ```
 Ignores the remapping of the webtiles menu key.
+
+## Experimental Arrow Key Support
+```
+#$ EXPERIMENTAL_ARROW_KEY_SUPPORT = hjklyubn
+```
+```
+#$ EXPERIMENTAL_ARROW_KEY_SUPPORT = number_pad
+```
+Map the arrow keys to hjkl or 2468. This feature is experimental.
