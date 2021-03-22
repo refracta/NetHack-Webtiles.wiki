@@ -37,7 +37,7 @@ It always starts with `#$`
 #$ DEFAULT_TILE_NAME = <TileName>
 <TileName>: Absurd-64x64, DawnHack-32x32, Geoduck-30x50, NetHack-32x32, NethackModern-128x128, Nevanda-32x32, Nevanda-64x64
 ```
-![](https://user-images.githubusercontent.com/58779799/111501484-5ff31400-8788-11eb-9395-53532bf024e5.gif)
+![](https://user-images.githubusercontent.com/58779799/111670796-951c6680-885b-11eb-87db-356f4a40b23f.gif)
 
 ## Custom Tile Support
 ```
